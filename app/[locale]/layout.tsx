@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, JetBrains_Mono, Space_Grotesk } from "next/font/google";
 import { notFound } from "next/navigation";
+import { Analytics } from "@/components/layout/Analytics";
 import { ThemeScript } from "@/components/ui/ThemeScript";
 import { getDictionary } from "@/content";
 import {
@@ -90,7 +91,10 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[lo
       <head>
         <ThemeScript />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }

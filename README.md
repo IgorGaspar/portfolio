@@ -97,6 +97,10 @@ Todas ficam só no servidor: nada aqui recebe o prefixo `NEXT_PUBLIC_`.
 | `AGENT_RATE_LIMIT_MAX`, `AGENT_RATE_LIMIT_WINDOW` | Requisições por IP e janela (padrão: 20 por hora) |
 | `AGENT_DAILY_LIMIT` | Teto de chamadas ao agente por dia UTC, para o site inteiro (padrão: 200). Acima disso, o agente encaminha os visitantes ao e-mail |
 | `SITE_ENV` | `staging` no ambiente de ensaio: `noindex` em todas as respostas e `robots.txt` bloqueando tudo. É lida no build, então também precisa ser variável de build. Em produção, deixe vazia |
+| `UMAMI_WEBSITE_ID` | Liga o contador de visitas ([Umami](https://umami.is), sem cookies nem dados pessoais). Vazia, nenhum script é carregado; no ensaio fica sempre desligado. É lida no build, então também precisa ser variável de build |
+| `UMAMI_SCRIPT_URL` | Opcional: endereço de um Umami próprio (padrão: Umami Cloud) |
+
+O link curto `/folder` (QR code do folder impresso) redireciona para a página inicial com `utm_source=folder`, e o Umami mostra quantas visitas vieram dele.
 
 ### Scripts
 
