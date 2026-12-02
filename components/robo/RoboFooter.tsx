@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { robo } from "@/content/robo";
+import { BrandLogo } from "../brand/BrandLogo";
 import { WhatsAppLink } from "./WhatsAppLink";
 
 export function RoboFooter() {
@@ -8,7 +9,10 @@ export function RoboFooter() {
     // corner (raised above that bar on phones), so neither covers the links.
     <footer className="border-t border-border pb-32 sm:pb-16">
       <div className="container-page flex flex-wrap items-center justify-between gap-4 py-8 text-sm text-muted">
-        <p>{robo.footer}</p>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
+          <BrandLogo className="text-text" />
+          <p>{robo.footer}</p>
+        </div>
         <div className="flex flex-wrap items-center gap-x-6">
           <Link href="/robo-de-ofertas/ajuda" className="py-2 transition-colors hover:text-text">
             Central de ajuda

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { pt } from "@/content/pt";
 import { vitrine } from "@/content/vitrine";
+import { BrandLogo } from "../brand/BrandLogo";
 import { LocaleSwitch } from "../layout/LocaleSwitch";
 import { NavMenu } from "../layout/NavMenu";
 import { WhatsAppLink } from "../robo/WhatsAppLink";
@@ -14,12 +15,8 @@ export function VitrineNav() {
       className="fixed inset-x-0 top-0 z-40 border-b border-border bg-bg/80 backdrop-blur-md transition-colors duration-300 data-[top]:border-transparent data-[top]:bg-transparent data-[top]:backdrop-blur-none"
     >
       <div className="container-page flex h-16 items-center justify-between gap-4">
-        <Link
-          href="/"
-          className="font-display text-lg font-bold tracking-tight"
-          aria-label="Igor Gaspar"
-        >
-          IG<span className="text-accent">.</span>
+        <Link href="/" aria-label="GasparTech">
+          <BrandLogo />
         </Link>
 
         <nav aria-label={pt.ui.mainNav} className="hidden lg:block">

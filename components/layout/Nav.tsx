@@ -6,6 +6,7 @@ import { WhatsAppLink } from "../robo/WhatsAppLink";
 import { ThemeToggle } from "../ui/ThemeToggle";
 import { LocaleSwitch } from "./LocaleSwitch";
 import { NavMenu } from "./NavMenu";
+import { BrandLogo } from "../brand/BrandLogo";
 
 export function Nav({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   // Other pages of the site (Portuguese only), before the sections of this one.
@@ -25,12 +26,8 @@ export function Nav({ locale, dict }: { locale: Locale; dict: Dictionary }) {
       className="fixed inset-x-0 top-0 z-40 border-b border-border bg-bg/80 backdrop-blur-md transition-colors duration-300 data-[top]:border-transparent data-[top]:bg-transparent data-[top]:backdrop-blur-none"
     >
       <div className="container-page flex h-16 items-center justify-between gap-4">
-        <Link
-          href={localeHome(locale)}
-          className="font-display text-lg font-bold tracking-tight"
-          aria-label="Igor Gaspar"
-        >
-          IG<span className="text-accent">.</span>
+        <Link href={localeHome(locale)} aria-label="GasparTech">
+          <BrandLogo />
         </Link>
 
         <nav aria-label={dict.ui.mainNav} className="hidden lg:block">
