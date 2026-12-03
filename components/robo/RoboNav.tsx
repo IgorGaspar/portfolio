@@ -4,6 +4,7 @@ import { robo } from "@/content/robo";
 import { NavMenu } from "../layout/NavMenu";
 import { ThemeToggle } from "../ui/ThemeToggle";
 import { WhatsAppLink } from "./WhatsAppLink";
+import { BrandLogo } from "../brand/BrandLogo";
 
 /** Header of the offers-bot page: same shell as the portfolio nav, with the page's own sections. */
 export function RoboNav() {
@@ -13,12 +14,8 @@ export function RoboNav() {
       className="fixed inset-x-0 top-0 z-40 border-b border-border bg-bg/80 backdrop-blur-md transition-colors duration-300 data-[top]:border-transparent data-[top]:bg-transparent data-[top]:backdrop-blur-none"
     >
       <div className="container-page flex h-16 items-center justify-between gap-4">
-        <Link
-          href="/"
-          className="font-display text-lg font-bold tracking-tight"
-          aria-label="Igor Gaspar"
-        >
-          IG<span className="text-accent">.</span>
+        <Link href="/" aria-label="GasparTech">
+          <BrandLogo />
         </Link>
 
         <nav aria-label="Seções da página" className="hidden lg:block">

@@ -4,6 +4,7 @@ import { ajuda } from "@/content/ajuda";
 import { robo } from "@/content/robo";
 import { ThemeToggle } from "../ui/ThemeToggle";
 import { WhatsAppLink } from "../robo/WhatsAppLink";
+import { BrandLogo } from "../brand/BrandLogo";
 
 /** Header of the help center: a plain bar with a way back to the sales page and to WhatsApp. */
 export function AjudaNav() {
@@ -11,12 +12,8 @@ export function AjudaNav() {
     <header className="sticky top-0 z-40 border-b border-border bg-bg/80 backdrop-blur-md">
       <div className="container-page flex h-16 items-center justify-between gap-4">
         <div className="flex items-center gap-4">
-          <Link
-            href="/"
-            className="font-display text-lg font-bold tracking-tight"
-            aria-label="Igor Gaspar"
-          >
-            IG<span className="text-accent">.</span>
+          <Link href="/" aria-label="GasparTech">
+            <BrandLogo />
           </Link>
           <span aria-hidden="true" className="h-5 w-px bg-border" />
           <Link

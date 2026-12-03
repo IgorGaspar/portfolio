@@ -8,7 +8,7 @@ export const mailto = (subject: string) =>
   `mailto:${contact.email}?subject=${encodeURIComponent(subject)}`;
 
 /** WhatsApp is the sales channel of the offers bot (/robo-de-ofertas). */
-const whatsappNumber = "5511986893761";
+const whatsappNumber = "5511910794888";
 
 export const whatsapp = (text: string) =>
   `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;

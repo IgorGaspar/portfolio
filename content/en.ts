@@ -299,14 +299,14 @@ export const en: Dictionary = {
     title: "Let's talk.",
     text: "Whether it's a role or a project, I reply personally.",
     emailLabel: "Email",
-    location: "Mauá, São Paulo, Brazil · remote, or on-site in Greater São Paulo",
+    location: "São Paulo, Brazil · remote, or on-site in Greater São Paulo",
     languages:
       "Languages: Portuguese (native), English (professional working), Spanish (elementary)",
     ctaHire: "Hire me for your team",
     ctaProject: "I have a project",
     closing: "Or ask my agent.",
   },
-  footer: { text: "© 2026 Igor Gaspar · Built with Next.js and Claude" },
+  footer: { text: "© 2026 Igor Gaspar · Built with Next.js" },
   ui: {
     skipToContent: "Skip to content",
     mainNav: "Main navigation",
