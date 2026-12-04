@@ -169,8 +169,18 @@ test("the offers bot plays as a looping clip on the showcase and on its page", a
     await expect(video).toHaveAttribute("poster", "/media/robo/bot-poster.webp");
     await expect(video).toHaveJSProperty("loop", true);
     await expect(video).toHaveJSProperty("muted", true);
-    await video.scrollIntoViewIfNeeded();
-    await expect.poll(() => video.evaluate((v: HTMLVideoElement) => !v.paused), { timeout: 15_000 }).toBe(true);
+    // Scrolled again on every attempt: an instant jump can land just before a deferred
+    // ScrollTrigger.refresh(), which still holds the old scroll position and puts the page
+    // back at the top, where the clip is rightly paused.
+    await expect
+      .poll(
+        async () => {
+          await video.scrollIntoViewIfNeeded();
+          return video.evaluate((v: HTMLVideoElement) => !v.paused);
+        },
+        { timeout: 15_000 },
+      )
+      .toBe(true);
     for (const src of ["/media/robo/bot.webm", "/media/robo/bot.mp4", "/media/robo/bot-poster.webp"]) {
       expect((await page.request.get(src)).status()).toBe(200);
     }
