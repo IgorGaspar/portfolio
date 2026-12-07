@@ -7,6 +7,7 @@
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
+import "./three-console";
 import { buildNetwork, linesFragment, linesVertex, pointsFragment, pointsVertex } from "./network";
 
 const MAX_TILT = THREE.MathUtils.degToRad(8);
