@@ -26,7 +26,7 @@ export function PortfolioPage({ locale }: { locale: Locale }) {
     "@type": "Person",
     name: "Igor Gaspar",
     url: `${siteUrl}${aboutPath(locale)}`,
-    jobTitle: locale === "pt" ? "Engenheiro de IA e Desenvolvedor Fullstack" : "AI Engineer & Fullstack Developer",
+    jobTitle: locale === "pt" ? "Engenheiro de Software e IA" : "Software & AI Engineer",
     description: dict.meta.description,
     inLanguage: htmlLang[locale],
     sameAs: ["https://linkedin.com/in/igorfgaspar", "https://github.com/IgorGaspar"],

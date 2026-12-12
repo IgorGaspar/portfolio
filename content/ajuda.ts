@@ -679,6 +679,28 @@ export const ajuda = {
           ],
         },
         {
+          id: "linhas-do-post",
+          title: "O que aparece no post",
+          blocks: [
+            {
+              type: "p",
+              text: "Além do nome e do preço, o post mostra quem vende (Vendido e enviado pela Amazon, Loja oficial, Full, Shopee Mall), o preço no Pix, o parcelamento, o cupom no formato \"Use o cupom: CÓDIGO\" com o preço final, o emoji do tema do produto (❄️❄️❄️ num ar-condicionado), frete grátis para assinantes (Prime, Meli+), oferta relâmpago com o horário do fim e o selo \"Menor preço dos últimos 30 dias\". Cada linha só aparece quando a loja informa o dado; Pix e parcelas da Amazon vêm pela extensão ou pelo atalho.",
+            },
+            {
+              type: "code",
+              text: "mensagem\nmensagem emoji off\nmensagem pix parcelas on\nmensagem tudo off\nmensagem vendedor shein Vendido e enviado pela Shein\nmensagem exemplo",
+            },
+            {
+              type: "p",
+              text: "mensagem mostra cada parte, ligada ou desligada; as partes são vendedor, pix, parcelas, cupom, emoji, beneficio e menorpreco (off desliga, on liga, vale mais de uma); mensagem tudo off volta ao post simples de antes; mensagem vendedor com a loja e um texto põe uma etiqueta fixa naquela loja, para quando ela não informa o vendedor (com auto no lugar do texto, tira); mensagem exemplo mostra como o próximo post da fila vai sair.",
+            },
+            {
+              type: "p",
+              text: "O selo de menor preço usa o histórico que o próprio robô monta: ele só aparece depois de o robô ver o preço do produto por alguns dias. Quando o preço \"De\" nunca apareceu nesse histórico (desconto inventado), o \"De\" sai do post e a busca automática deixa a oferta de fora.",
+            },
+          ],
+        },
+        {
           id: "texto-livre",
           title: "Texto livre no grupo",
           blocks: [
@@ -972,6 +994,9 @@ export const commandList: { command: string; does: string; topic: string; plan: 
   { command: "pausar / voltar", does: "Para e retoma as postagens.", topic: "fila-e-horarios", plan: "Todos" },
   { command: "grupos / grupo 2", does: "Lista os grupos e escolhe o grupo de envio.", topic: "primeiros-passos", plan: "Todos" },
   { command: "titulo / titulo auto", does: "Mostra ou troca o título das ofertas, de todas as lojas ou de uma só (auto volta ao padrão).", topic: "postar-links", plan: "Todos" },
+  { command: "mensagem / mensagem emoji off", does: "Mostra e liga/desliga as linhas do post: vendedor, pix, parcelas, cupom, emoji, beneficio, menorpreco (tudo off volta ao post simples).", topic: "postar-links", plan: "Todos" },
+  { command: "mensagem vendedor shein <texto>", does: "Etiqueta fixa de uma loja, quando ela não informa o vendedor (auto tira).", topic: "postar-links", plan: "Todos" },
+  { command: "mensagem exemplo", does: "Mostra como o próximo post da fila vai sair.", topic: "postar-links", plan: "Todos" },
   { command: "postar texto", does: "Posta no grupo exatamente o texto que vier depois.", topic: "postar-links", plan: "Todos" },
   { command: "cupom <link> / cupom off", does: "Coloca ou tira o cupom da Shopee nas ofertas.", topic: "cupons-e-avisos", plan: "Todos" },
   { command: "cupons", does: "Posta “CUPONS ATUALIZADOS” com o link do cupom.", topic: "cupons-e-avisos", plan: "Todos" },

@@ -3,7 +3,7 @@ import type { Dictionary } from "./types";
 // Copy from section 2B of the spec (docs/PACOTE-PARA-O-CODE.md). Do not edit without updating the spec.
 export const en: Dictionary = {
   meta: {
-    title: "Igor Gaspar · AI Engineer & Fullstack Developer",
+    title: "Igor Gaspar · Software & AI Engineer",
     description:
       "I build products with AI agents that work in production, from prompt to database. See my projects and stack, and talk to my agent.",
   },
@@ -15,7 +15,7 @@ export const en: Dictionary = {
     cta: "Get in touch",
   },
   hero: {
-    eyebrow: "Igor Gaspar · AI Engineer & Fullstack Developer",
+    eyebrow: "Igor Gaspar · Software & AI Engineer",
     title: "I put AI agents into production.",
     subtitle:
       "From prompt to database. I build LLM products that work beyond the demo: tested, secure with user data, and deployed.",
@@ -54,7 +54,7 @@ export const en: Dictionary = {
     ],
   },
   projects: {
-    title: "Projects in production.",
+    title: "AI products in production",
     subtitle: "Three real systems, three different ways of using Claude.",
     items: {
       monai: {
@@ -91,7 +91,7 @@ export const en: Dictionary = {
           "MonAI on a laptop and a phone: an expense is written in plain language, the agent shows a preview with account, category and new balance, and the entry is confirmed",
       },
       b2b: {
-        badge: "Engineering case · live",
+        badge: "Technical case",
         title: "Autonomous sales agent for B2B events",
         summary:
           "From first contact to sales meeting: a Telegram agent that captures, enriches and nurtures every lead from an event.",
@@ -257,9 +257,9 @@ export const en: Dictionary = {
         heading: "**Systems Analysis and Development**, Universidade Cruzeiro do Sul",
       },
       {
-        period: "2023–present",
+        period: "2023–2026",
         heading: "**Fullstack Developer**, Farmarcas.",
-        body: ".NET and Angular every day. I drive initiatives end to end, from research and proof of concept to production. I refactored a flow that fired multiple simultaneous requests into a single call: from 40 s down to 8 s. I brought AI assistants and agents into the team's development workflow.",
+        body: ".NET and Angular every day. I drove initiatives end to end, from research and proof of concept to production. I refactored a flow that fired multiple simultaneous requests into a single call: from 40 s down to 8 s. I brought AI assistants and agents into the team's development workflow.",
         stat: "40 s → 8 s",
       },
       {

@@ -8,14 +8,14 @@ O Igor trabalha de forma autônoma e vende produtos e serviços com a marca "Igo
 - O que é: serviço gerenciado que posta ofertas de afiliado da Shopee, do Mercado Livre e da Shein, com o link de afiliado do cliente, em grupos de WhatsApp, nos horários que o cliente escolher. É só automação, sem IA. Já roda todos os dias num grupo de ofertas real.
 - Página de apresentação e contratação: https://igorgaspar.tech/robo-de-ofertas
 - Planos:
-  - Essencial: R$ 99/mês (1º mês R$ 79), implantação R$ 200. Shopee e Mercado Livre pelo link do próprio cliente.
-  - Plus (o recomendado): R$ 119/mês (1º mês R$ 99), implantação R$ 300. O robô busca sozinho as ofertas da Shopee que mais pagam, transforma links da Shopee ou do Mercado Livre em link de afiliado do cliente e inclui a Shein.
+  - Essencial: R$ 99/mês, implantação inclusa. Oferta de fim de ano: 1º mês por R$ 49 para quem assinar até 31/12. Shopee e Mercado Livre pelo link do próprio cliente.
+  - Plus (o recomendado): R$ 119/mês, implantação inclusa. Oferta de fim de ano: 1º mês por R$ 59 para quem assinar até 31/12. O robô busca sozinho as ofertas da Shopee que mais pagam, transforma links da Shopee ou do Mercado Livre em link de afiliado do cliente e inclui a Shein.
   - Pro: em breve, valores a definir, com 2 grupos extras inclusos.
 - Grupo extra: R$ 29/mês (Essencial e Plus). Sem fidelidade. Pagamento por Pix, pelo próprio robô; com 3 dias de atraso as postagens pausam até o pagamento cair.
 - Postagens ilimitadas, no ritmo seguro para o WhatsApp.
 - O cliente providencia: um chip novo para o robô, o grupo no número pessoal dele, as contas de afiliado (o Igor ajuda a criar e conectar) e o celular do robô ligado.
 - Prazos: a implantação leva poucos dias; o chip novo aquece por 1 a 2 semanas, postando aos poucos, antes de entrar no ritmo cheio.
-- A comissão vai direto para a conta de afiliado do cliente. O Igor cobra só a implantação e a mensalidade, nunca uma porcentagem das vendas.
+- A comissão vai direto para a conta de afiliado do cliente. Não há taxa de implantação: o Igor cobra só a mensalidade, nunca uma porcentagem das vendas.
 - Para contratar: botão de WhatsApp na própria página do robô.
 - Regras: nunca dizer que o robô usa IA; nunca prometer vendas, comissão ou resultado; nunca garantir que o número não será bloqueado pelo WhatsApp (o robô segue um limite de postagens por hora pensado para o WhatsApp e o grupo fica no número pessoal do cliente); nunca falar em "suporte prioritário" nem em limite diário de postagens.
 

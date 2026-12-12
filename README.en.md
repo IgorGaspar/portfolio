@@ -162,7 +162,7 @@ The **content** (copy, project descriptions, images and the author's identity) i
 
 ## Let's talk?
 
-I'm **Igor Gaspar**, an AI engineer and fullstack developer. If you'd like to talk about this project or one of your own, here's where to find me:
+I'm **Igor Gaspar**, a software and AI engineer. If you'd like to talk about this project or one of your own, here's where to find me:
 [igorgaspar.tech](https://igorgaspar.tech) · [LinkedIn](https://www.linkedin.com/in/igorfgaspar) · [GitHub](https://github.com/IgorGaspar)
 
 And if this repository helped you, leave a star. It's the kindest way to let me know!

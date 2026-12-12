@@ -11,8 +11,8 @@ export type Plan = {
   /** Monthly price, or the launch note while the plan is not on sale. */
   price: string;
   priceNote?: string;
-  firstMonth?: string;
-  setup?: string;
+  /** First-month promotional price, shown above the regular monthly price. */
+  promo?: { price: string; until: string };
   badge?: string;
   summary: string;
   features: PlanFeature[];
@@ -141,8 +141,12 @@ export const robo = {
   },
   plans: {
     title: "Planos.",
-    subtitle: "Postagens ilimitadas em todos os planos, no ritmo seguro para o WhatsApp.",
+    subtitle: "Só a mensalidade: implantação inclusa e postagens ilimitadas em todos os planos, no ritmo seguro para o WhatsApp.",
     perMonth: "/mês",
+    promoFrom: "De",
+    promoPeriod: "no 1º mês",
+    promoThen: "Depois,",
+    promoUntil: "Oferta até",
     included: "Incluso",
     notIncluded: "Não incluso",
     items: [
@@ -150,8 +154,7 @@ export const robo = {
         id: "essencial",
         name: "Essencial",
         price: "R$ 99",
-        firstMonth: "1º mês por R$ 79",
-        setup: "Implantação: R$ 200",
+        promo: { price: "R$ 49", until: "31/12" },
         summary:
           "Você manda os links da Shopee e do Mercado Livre, o robô cria a mensagem, agenda e posta.",
         features: features(2),
@@ -163,8 +166,7 @@ export const robo = {
         id: "plus",
         name: "Plus",
         price: "R$ 119",
-        firstMonth: "1º mês por R$ 99",
-        setup: "Implantação: R$ 300",
+        promo: { price: "R$ 59", until: "31/12" },
         badge: "Recomendado",
         summary:
           "O robô busca sozinho as ofertas da Shopee que mais pagam, no seu nicho. E qualquer link da Shopee ou do Mercado Livre vira o seu link de afiliado.",
@@ -190,13 +192,9 @@ export const robo = {
       "* Usa o login da sua conta de afiliado, que precisa ser renovado de tempos em tempos. O robô avisa quando for a hora.",
   },
   setup: {
-    title: "Implantação.",
+    title: "Implantação inclusa.",
     subtitle:
-      "Pagamento único. Você recebe o grupo funcionando. A do Pro sai junto com o lançamento.",
-    prices: [
-      { plan: "Plano Essencial", price: "R$ 200" },
-      { plan: "Plano Plus", price: "R$ 300" },
-    ],
+      "Sem taxa de implantação: você recebe o grupo funcionando e paga só a mensalidade do plano.",
     includedTitle: "O que está incluso",
     included: [
       "Ligar o número do robô ao sistema, pelo QR Code",
@@ -241,7 +239,7 @@ export const robo = {
       },
       {
         title: "Para onde vai a comissão?",
-        body: "Direto para a sua conta de afiliado. Eu cobro só a implantação e a mensalidade, nunca uma porcentagem das suas vendas.",
+        body: "Direto para a sua conta de afiliado. Eu cobro só a mensalidade, nunca uma porcentagem das suas vendas.",
       },
       {
         title: "Meu número corre risco de bloqueio?",
