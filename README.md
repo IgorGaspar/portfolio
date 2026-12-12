@@ -162,7 +162,7 @@ O **conteúdo** (textos, descrições de projetos, imagens e a identidade do aut
 
 ## Vamos conversar?
 
-Sou **Igor Gaspar**, engenheiro de IA e desenvolvedor fullstack. Se quiser falar sobre este projeto ou sobre um projeto seu, me encontre aqui:
+Sou **Igor Gaspar**, engenheiro de software e IA. Se quiser falar sobre este projeto ou sobre um projeto seu, me encontre aqui:
 [igorgaspar.tech](https://igorgaspar.tech) · [LinkedIn](https://www.linkedin.com/in/igorfgaspar) · [GitHub](https://github.com/IgorGaspar)
 
 E se este repositório te ajudou, deixe uma estrela. É o jeito mais gentil de me contar!

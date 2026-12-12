@@ -2,7 +2,7 @@ import type { Dictionary } from "./types";
 
 export const pt: Dictionary = {
   meta: {
-    title: "Sobre Igor Gaspar · Engenheiro de IA e Desenvolvedor Fullstack",
+    title: "Sobre Igor Gaspar · Engenheiro de Software e IA",
     description:
       "Construo produtos com agentes de IA que funcionam em produção: do prompt ao banco de dados. Veja projetos, stack e converse com meu agente.",
   },
@@ -16,7 +16,7 @@ export const pt: Dictionary = {
     cta: "Fale comigo",
   },
   hero: {
-    eyebrow: "Igor Gaspar · Engenheiro de IA & Desenvolvedor Fullstack",
+    eyebrow: "Igor Gaspar · Engenheiro de Software e IA",
     title: "Coloco agentes de IA em produção.",
     subtitle:
       "Do prompt ao banco de dados. Construo produtos com LLMs que funcionam fora da demo: com testes, segurança de dados e deploy.",
@@ -55,7 +55,7 @@ export const pt: Dictionary = {
     ],
   },
   projects: {
-    title: "Projetos em produção.",
+    title: "Produtos com IA em produção",
     subtitle: "Três sistemas reais, três formas diferentes de usar Claude.",
     productsLink: "Quer algo assim para o seu negócio? Veja os produtos",
     items: {
@@ -92,7 +92,7 @@ export const pt: Dictionary = {
           "MonAI no notebook e no celular: o gasto é escrito em linguagem natural, o agente mostra a prévia com conta, categoria e novo saldo, e o lançamento é confirmado",
       },
       b2b: {
-        badge: "Case de engenharia · em produção",
+        badge: "Case técnico",
         title: "Agente autônomo de vendas para eventos B2B",
         summary:
           "Do primeiro contato à reunião comercial: um agente no Telegram que capta, enriquece e acompanha cada lead de um evento.",
@@ -257,9 +257,9 @@ export const pt: Dictionary = {
         heading: "**Análise e Desenvolvimento de Sistemas**, Universidade Cruzeiro do Sul",
       },
       {
-        period: "2023–hoje",
+        period: "2023–2026",
         heading: "**Desenvolvedor Fullstack**, Farmarcas.",
-        body: ".NET e Angular no dia a dia. Conduzo frentes de ponta a ponta, do estudo e da POC à produção. Refatorei um fluxo que disparava várias requisições simultâneas para uma única chamada: de 40 s para 8 s. Levei assistentes e agentes de IA para o fluxo de desenvolvimento da equipe.",
+        body: ".NET e Angular no dia a dia. Conduzi frentes de ponta a ponta, do estudo e da POC à produção. Refatorei um fluxo que disparava várias requisições simultâneas para uma única chamada: de 40 s para 8 s. Levei assistentes e agentes de IA para o fluxo de desenvolvimento da equipe.",
         stat: "40 s → 8 s",
       },
       {
