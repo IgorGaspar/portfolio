@@ -12,15 +12,6 @@ export function RoboSetup() {
       <div className="container-page">
         <SectionHeading id="implantacao-title" title={setup.title} subtitle={setup.subtitle} />
 
-        <dl className="mt-12 divide-y divide-border border-y border-border">
-          {setup.prices.map((item) => (
-            <div key={item.plan} className="flex items-baseline justify-between gap-4 py-5">
-              <dt className="text-muted">{item.plan}</dt>
-              <dd className="font-display text-2xl font-bold sm:text-3xl">{item.price}</dd>
-            </div>
-          ))}
-        </dl>
-
         <div className="mt-16 grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div data-reveal="up">
             <h3 className={labelClass}>{setup.includedTitle}</h3>

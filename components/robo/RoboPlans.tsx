@@ -38,17 +38,42 @@ export function RoboPlans() {
                     {plan.badge && <Badge>{plan.badge}</Badge>}
                   </div>
 
-                  <div className="mt-6">
-                    <p className="flex items-baseline gap-1">
-                      <span className="font-display text-4xl font-bold sm:text-5xl">
-                        {plan.price}
-                      </span>
-                      {!upcoming && <span className="text-muted">{plans.perMonth}</span>}
-                    </p>
-                    <p className="mt-2 font-mono text-sm text-accent">
-                      {plan.firstMonth ?? plan.priceNote}
-                    </p>
-                  </div>
+                  {plan.promo ? (
+                    <div className="mt-6">
+                      <p className="text-lg text-muted">
+                        <span className="sr-only">{plans.promoFrom} </span>
+                        <s>
+                          {plan.price}
+                          {plans.perMonth}
+                        </s>
+                      </p>
+                      <p className="flex flex-wrap items-baseline gap-x-2">
+                        <span className="font-display text-5xl font-bold text-accent sm:text-6xl">
+                          {plan.promo.price}
+                        </span>
+                        <span className="font-medium">{plans.promoPeriod}</span>
+                      </p>
+                      <p className="mt-2 text-sm text-muted">
+                        {plans.promoThen} {plan.price}
+                        {plans.perMonth}
+                      </p>
+                      <p className="mt-3 inline-block rounded-full border border-accent px-3 py-1 font-mono text-xs text-accent">
+                        {plans.promoUntil} {plan.promo.until}
+                      </p>
+                    </div>
+                  ) : (
+                    <div className="mt-6">
+                      <p className="flex items-baseline gap-1">
+                        <span className="font-display text-4xl font-bold sm:text-5xl">
+                          {plan.price}
+                        </span>
+                        {!upcoming && <span className="text-muted">{plans.perMonth}</span>}
+                      </p>
+                      {plan.priceNote && (
+                        <p className="mt-2 font-mono text-sm text-accent">{plan.priceNote}</p>
+                      )}
+                    </div>
+                  )}
 
                   <p className="mt-6 text-muted">{plan.summary}</p>
 
@@ -79,7 +104,6 @@ export function RoboPlans() {
                   </ul>
 
                   <div className="mt-auto self-end pt-8">
-                    {plan.setup && <p className="mb-4 text-sm text-muted">{plan.setup}</p>}
                     <WhatsAppLink
                       draft={plan.draft}
                       className={`btn w-full ${featured ? "btn-solid" : ""}`}
